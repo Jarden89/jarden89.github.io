@@ -14,17 +14,17 @@
     "text": "This site is currently under construction.\nPlease bear with me whilst I learn how to publish a website with Quarto.\nOccasionally I write down my thoughts."
   },
   {
-    "objectID": "posts/test/post.html",
-    "href": "posts/test/post.html",
-    "title": "Blog Post Test",
-    "section": "",
-    "text": "This is a quick test to see if I’m doing this correctly. If you’re reading this, it worked!"
-  },
-  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "posts/test/post.html",
+    "href": "posts/test/post.html",
+    "title": "Blog Post Test",
+    "section": "",
+    "text": "This is a quick test to see if I’m doing this correctly. If you’re reading this, it worked!"
   }
 ]
