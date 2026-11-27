@@ -6,4 +6,4 @@ This site is currently under construction.
 
 Please bear with me whilst I learn how to publish a website with Quarto.
 
-Occasionally I [write down my thoughts](about.qmd).
+Occasionally I [write down my thoughts](posts.qmd).
