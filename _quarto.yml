@@ -3,13 +3,11 @@ project:
   output-dir: docs
 
 website:
-  title: "Jarden.me"
+  title: "Jarden"
   navbar:
     left:
-      - href: index.qmd
-        text: Home
-      - about.qmd
       - posts.qmd
+      - about.qmd
 
 format:
   html:
