@@ -1,7 +1,9 @@
 I'm Jarden, and this is my personal website.
 
-As you can see, this site is currently under construction.
+As you can see, this site is somewhat under construction.
 
-I'm currently trying to work with the [garage door up](https://notes.andymatuschak.org/About_these_notes?stackedNotes=zCMhncA1iSE74MKKYQS5PBZ). Bear with me whilst I tinker with the site.
+I'm trying to work with the [garage door up](https://notes.andymatuschak.org/About_these_notes?stackedNotes=zCMhncA1iSE74MKKYQS5PBZ). If you want to see the code that makes this website work you can check out the [GitHub repo](https://github.com/Jarden89/jarden89.github.io).
+
+Bear with me whilst I tinker with the site.
 
 Occasionally I [write down my thoughts](posts.qmd).
