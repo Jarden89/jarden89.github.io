@@ -4,10 +4,17 @@ project:
 
 website:
   title: "Jarden"
+  favicon: favicon.jpg
+  site-url: www.jarden.me
   navbar:
     left:
       - posts.qmd
       - about.qmd
+  # Provide next and previous article links in footer
+  page-navigation: true
+  # Provide a 'back to top' navigation button
+  back-to-top-navigation: true
+
 
 format:
   html:

@@ -4,27 +4,27 @@
     "href": "posts.html",
     "title": "Blog",
     "section": "",
-    "text": "This is my personal blog where I showcase some of my professional work and learning. Any opinions expressed are mine alone.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Modified - Oldest\n      \n      \n        Modified - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\nBlog Post Test\n\n1 min\n\n\ntest\n\nstuff\n\n\n\nA quick test to see if I’m using Quarto correctly.\n\n\n\nAug 5, 2024\n\n\n\n\n11/27/26, 11:38:42 PM\n\n\n\n\nNo matching items"
+    "text": "This is my personal blog where I showcase some of my professional work and learning. Any opinions expressed are mine alone.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Modified - Oldest\n      \n      \n        Modified - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\nBlog Post Test\n\n1 min\n\n\ntest\n\nstuff\n\n\n\nA quick test to see if I’m using Quarto correctly.\n\n\n\nAug 5, 2024\n\n\n\n\n11/27/26, 11:38:42 PM\n\n\n\n\nNo matching items\n Back to top"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Home",
+    "title": "Hi",
     "section": "",
-    "text": "This site is currently under construction.\nPlease bear with me whilst I learn how to publish a website with Quarto.\nOccasionally I write down my thoughts."
+    "text": "I’m Jarden, and this is my personal website.\nAs you can see, this site is currently under construction.\nI’m currently trying to work with the garage door up. Bear with me whilst I tinker with the site.\nOccasionally I write down my thoughts.\n\n\n\n Back to top"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "About this site\n\n1 + 1\n\n[1] 2\n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "posts/test/post.html",
     "href": "posts/test/post.html",
     "title": "Blog Post Test",
     "section": "",
-    "text": "This is a quick test to see if I’m doing this correctly. If you’re reading this, it worked!"
+    "text": "This is a quick test to see if I’m doing this correctly. If you’re reading this, it worked!\n\n\n\n Back to top"
   }
 ]

@@ -1,9 +1,11 @@
 ---
-title: "Home"
+title: "Hi"
 ---
 
-This site is currently under construction.
+I'm Jarden, and this is my personal website.
 
-Please bear with me whilst I learn how to publish a website with Quarto.
+As you can see, this site is currently under construction.
+
+I'm currently trying to work with the [garage door up](https://notes.andymatuschak.org/About_these_notes?stackedNotes=zCMhncA1iSE74MKKYQS5PBZ). Bear with me whilst I tinker with the site.
 
 Occasionally I [write down my thoughts](posts.qmd).
