@@ -6,4 +6,4 @@ I'm trying to work with the [garage door up](https://notes.andymatuschak.org/Abo
 
 Bear with me whilst I tinker with the site.
 
-Occasionally I [write down my thoughts](posts.qmd).
+Occasionally I [write down my thoughts](blog.qmd).
