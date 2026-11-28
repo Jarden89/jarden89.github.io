@@ -8,7 +8,7 @@ website:
   site-url: www.jarden.me
   navbar:
     left:
-      - posts.qmd
+      - blog.qmd
       - about.qmd
   # Provide next and previous article links in footer
   page-navigation: true

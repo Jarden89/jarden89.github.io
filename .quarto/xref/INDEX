@@ -13,5 +13,11 @@
   },
   "posts/2026/2026-11-28_teaching.qmd": {
     "2026-11-28_teaching.html": "6afe5fb8"
+  },
+  "blog/2024-08-05/post.qmd": {
+    "post.html": "4ec0d48a"
+  },
+  "blog.qmd": {
+    "blog.html": "155d2bdb"
   }
 }

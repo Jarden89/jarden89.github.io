@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>www.jarden.me/posts.html</loc>
-    <lastmod>2026-11-27T23:57:26.001Z</lastmod>
+    <loc>www.jarden.me/index.html</loc>
+    <lastmod>2026-11-28T12:40:29.937Z</lastmod>
   </url>
   <url>
-    <loc>www.jarden.me/index.html</loc>
-    <lastmod>2026-11-28T00:27:07.340Z</lastmod>
+    <loc>www.jarden.me/blog/2024-08-05/post.html</loc>
+    <lastmod>2026-11-28T12:51:17.571Z</lastmod>
   </url>
   <url>
     <loc>www.jarden.me/about.html</loc>
     <lastmod>2026-11-27T23:58:05.531Z</lastmod>
   </url>
   <url>
-    <loc>www.jarden.me/posts/test/post.html</loc>
-    <lastmod>2026-11-27T23:38:42.253Z</lastmod>
+    <loc>www.jarden.me/blog.html</loc>
+    <lastmod>2026-11-28T12:50:46.400Z</lastmod>
   </url>
 </urlset>

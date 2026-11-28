@@ -1,8 +1,8 @@
 [
   {
-    "listing": "/posts.html",
+    "listing": "/blog.html",
     "items": [
-      "/posts/test/post.html"
+      "/blog/2024-08-05/post.html"
     ]
   }
 ]

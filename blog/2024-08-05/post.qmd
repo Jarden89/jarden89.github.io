@@ -1,5 +1,5 @@
 ---
-title: "Blog Post Test"
+title: "Test Post Please Ignore"
 description: "A quick test to see if I'm using Quarto correctly."
 author:
   - name: Jarden
