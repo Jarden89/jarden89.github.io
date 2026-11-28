@@ -4,7 +4,7 @@ project:
 
 website:
   title: "Jarden"
-  favicon: favicon.jpg
+  favicon: assets/favicon.jpg
   site-url: www.jarden.me
   navbar:
     left:
