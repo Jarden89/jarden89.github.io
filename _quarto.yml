@@ -10,6 +10,7 @@ website:
     left:
       - blog.qmd
       - about.qmd
+      - now.qmd
   # Provide next and previous article links in footer
   page-navigation: true
   # Provide a 'back to top' navigation button

@@ -1,10 +1,24 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Jarden",
+    "objectID": "now.html",
+    "href": "now.html",
+    "title": "Now",
     "section": "",
-    "text": "I’m Jarden, and this is my personal website.\nAs you can see, this site is somewhat under construction.\nI’m trying to work with the garage door up. If you want to see the code that makes this website work you can check out the GitHub repo.\nBear with me whilst I tinker with the site.\nOccasionally I write down my thoughts.\n\n\n\n Back to top"
+    "text": "What I’m working on now.\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "This is my personal blog where I showcase some of my professional work and learning. Any opinions expressed are mine alone.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Modified - Oldest\n      \n      \n        Modified - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\nTest Post Please Ignore\n\n1 min\n\n\ntest\n\nstuff\n\n\n\nA quick test to see if I’m using Quarto correctly.\n\n\n\nAug 5, 2024\n\n\n\n\n11/28/26, 12:51:17 PM\n\n\n\n\nNo matching items\n Back to top"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About me\n\n\n\n Back to top"
   },
   {
     "objectID": "blog/2024-08-05/post.html",
@@ -14,17 +28,10 @@
     "text": "This is a quick test to see if I’m doing this correctly. If you’re reading this, it worked!\n\n\n\n Back to top"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jarden",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
-    "section": "",
-    "text": "This is my personal blog where I showcase some of my professional work and learning. Any opinions expressed are mine alone.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Modified - Oldest\n      \n      \n        Modified - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\nTest Post Please Ignore\n\n1 min\n\n\ntest\n\nstuff\n\n\n\nA quick test to see if I’m using Quarto correctly.\n\n\n\nAug 5, 2024\n\n\n\n\n11/28/26, 12:51:17 PM\n\n\n\n\nNo matching items\n Back to top"
+    "text": "I’m Jarden, and this is my personal website.\nAs you can see, this site is somewhat under construction.\nI’m trying to work with the garage door up. If you want to see the code that makes this website work you can check out the GitHub repo.\nBear with me whilst I tinker with the site.\nOccasionally I write down my thoughts.\n\n\n\n Back to top"
   }
 ]
